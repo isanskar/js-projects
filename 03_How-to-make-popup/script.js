@@ -1,6 +1,16 @@
-const PopupBtn = document.querySelector("body > button");
-const Popup = document.querySelector("body > div")
+const PopupBtn = document.querySelector("button");
+const closeIcon = document.querySelector(".close-icon");
+const Popup = document.querySelector(".popup-container")
+const overlay = document.querySelector(".overlay")
 
 PopupBtn.addEventListener('click',()=>{
-    Popup.classList.add('open');
+    Popup.classList.add('popup-open');
+})
+
+closeIcon.addEventListener('click',()=>{
+    Popup.classList.remove('popup-open');
+})
+
+overlay.addEventListener('click',()=>{
+    Popup.classList.remove('popup-open');
 })
